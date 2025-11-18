@@ -1,0 +1,28 @@
+Kiểm tra IP máy Flask:	Gõ ipconfig (Windows)
+Chạy sever : python api.py
+
+Cài fluter : flutter run
+Trước đó cần : Bật tính năng nhà phát triển trên điện thoại
+.............................
+📱 Bước 1: Vào Cài đặt (Settings)
+⚙️ Bước 2: Chọn Giới thiệu về điện thoại
+(trong một số máy là "Thông tin điện thoại", "About phone")
+
+🔢 Bước 3: Tìm dòng "Số bản dựng" (Build number)
+Nhấn 7 lần liên tiếp vào dòng này.
+
+=> Sẽ thấy thông báo "Bạn đã là nhà phát triển!" hoặc yêu cầu nhập mã PIN để xác nhận.
+
+🧑‍💻 Bước 4: Quay lại Cài đặt chính
+Vào mục mới xuất hiện: "Tùy chọn nhà phát triển" hoặc "Developer options"
+
+📡 Bước 5: Bật Gỡ lỗi USB (USB Debugging)
+Tìm dòng: Gỡ lỗi USB
+
+Bật công tắc sang ON
+............................
+
+Cắm điện thoại vào máy tính : cmd + flutter devices
+Check xem đã nhận được điện thoại chưa 
+Tiếp đến vô thư múc chứ Fluter : cd......
+rồi ghõ : flutter run

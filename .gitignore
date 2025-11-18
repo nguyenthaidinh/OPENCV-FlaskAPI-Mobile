@@ -1,0 +1,20 @@
+# Python venv
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Flask
+instance/
+*.db
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# System
+Thumbs.db
+.DS_Store
